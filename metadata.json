@@ -1,0 +1,6 @@
+{
+  "name": "Tailora",
+  "description": "Votre atelier, sous contrôle. Application de gestion d'atelier de couture : clients, mesures, commandes et paiements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

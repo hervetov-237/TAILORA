@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="tailoraBg" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#0069E0" />
+      <stop offset="55%" stop-color="#003A98" />
+      <stop offset="100%" stop-color="#00226C" />
+    </linearGradient>
+    <radialGradient id="tailoraGlow" cx="0.85" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#0077F1" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0077F1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#tailoraBg)" />
+  <rect width="512" height="512" rx="112" fill="url(#tailoraGlow)" />
+  <!-- Symbole T Tailora blanc (ruban et couture) -->
+  <path
+    d="M126 154 C126 138 139 126 155 126 L357 126 C373 126 386 138 386 154 C386 170 373 182 357 182 L286 182 L286 356 C286 373 273 386 256 386 C239 386 226 373 226 356 L226 182 L155 182 C139 182 126 170 126 154 Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M168 154 L344 154 M256 184 L256 352"
+    stroke="#023A8F"
+    stroke-width="6"
+    stroke-linecap="round"
+    stroke-dasharray="10 12"
+    opacity="0.32"
+  />
+</svg>
